@@ -1,12 +1,12 @@
 {
   "name": "Askesis",
   "short_name": "Askesis",
-  "description": "Diet, training log, skin care and upkeep.",
+  "description": "Diet, training, skin care, upkeep and progress. Daily discipline.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F2F2F7",
-  "theme_color": "#F2F2F7",
+  "background_color": "#1B3BF2",
+  "theme_color": "#1B3BF2",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
